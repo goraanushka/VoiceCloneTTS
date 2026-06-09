@@ -1,0 +1,18 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+SQLAlchemy==2.0.36
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+slowapi==0.1.9
+soundfile==0.12.1
+pydub==0.25.1
+numpy==1.26.4
+scipy==1.13.1
+librosa==0.11.0
+aiofiles==24.1.0
+pytest==8.3.4
+httpx==0.28.1
+# F5-TTS is installed locally from the official repository:
+# python -m pip install git+https://github.com/SWivid/F5-TTS.git

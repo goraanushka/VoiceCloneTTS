@@ -1,0 +1,2 @@
+# OpenVoice itself is installed from a local clone with: python -m pip install -e C:\local-models\OpenVoice
+git+https://github.com/myshell-ai/MeloTTS.git

@@ -1,0 +1,1 @@
+export default function Navbar(){return <div className='h-16 px-6 flex items-center justify-between border-b border-white/10 glass'><b className='text-xl'>VoiceClone<span className='text-blue-400'>TTS</span></b><span className='text-sm text-slate-300'>AI Voice SaaS Dashboard</span></div>}

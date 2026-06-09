@@ -1,0 +1,12 @@
+services:
+  backend:
+    build: ./backend
+    ports: ['8000:8000']
+    volumes: ['./data:/app/data','./models:/app/models','./outputs:/app/outputs','./backend/logs:/app/logs']
+    env_file: ./backend/.env
+    environment:
+      DATABASE_URL: sqlite:////app/data/voiceclone.db
+  frontend:
+    build: ./frontend
+    ports: ['5173:5173']
+    depends_on: [backend]

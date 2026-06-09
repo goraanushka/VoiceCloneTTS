@@ -1,0 +1,1 @@
+export default function Sidebar({page,setPage}){return <aside className='md:w-64 p-4 glass md:min-h-[calc(100vh-4rem)] flex md:block gap-2'>{['Home','Generate','History'].map(x=><button key={x} onClick={()=>setPage(x)} className={`w-full text-left px-4 py-3 rounded-xl mb-2 ${page===x?'bg-blue-500':'hover:bg-white/10'}`}>{x}</button>)}</aside>}
