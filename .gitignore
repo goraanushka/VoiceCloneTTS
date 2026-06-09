@@ -30,5 +30,6 @@ backend/logs/*
 *.log
 voiceclone.db
 *.zip
-
+README.md
+docker-compose.yml
 !.gitkeep
